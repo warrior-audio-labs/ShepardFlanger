@@ -1,0 +1,26 @@
+{
+  "slug": "ShepardFlanger",
+  "name": "Shepard Flanger",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/ShepardFlanger",
+  "manualUrl": "https://github.com/warrior-audio-labs/ShepardFlanger",
+  "sourceUrl": "https://github.com/warrior-audio-labs/ShepardFlanger",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "ShepardFlanger",
+      "name": "Shepard Flanger",
+      "description": "Accessible Shepard-tone flanger with endlessly rising or falling flanging.",
+      "tags": [
+        "Flanger",
+        "Effect"
+      ]
+    }
+  ]
+}
